@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insights | Emesen Management</title>
+<meta name="description" content="Field notes on delivery, diagnosis and getting development projects back on track, by Mwiche Namukulwa, PMP.">
+<link rel="canonical" href="https://emesenmanagement.com/insights.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emesen Management">
+<meta property="og:title" content="Insights | Emesen Management">
+<meta property="og:description" content="Field notes on delivery, diagnosis and getting development projects back on track, by Mwiche Namukulwa, PMP.">
+<meta property="og:url" content="https://emesenmanagement.com/insights.html">
+<meta property="og:image" content="https://emesenmanagement.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F2A38'/%3E%3Ctext x='28' y='47' font-family='Georgia,serif' font-size='44' fill='%23fff' text-anchor='middle'%3EE%3C/text%3E%3Ccircle cx='50' cy='44' r='5' fill='%23EA580C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;background:#FAF8F5;color:#0F2A38}
+  section{scroll-margin-top:78px}
+  a{color:inherit}
+  input,textarea,button{font-family:inherit}
+  input:focus,textarea:focus{outline:none;border-color:#EA580C!important}
+  img{max-width:100%}
+  @media (max-width:1010px){
+    header nav{gap:9px 13px!important}
+    header nav a{font-size:13.5px!important}
+  }
+  @media (max-width:860px){
+    /* section gutters */
+    [data-shell="sect"]{padding:48px 18px!important}
+    [data-shell="hero"]{padding:64px 18px 44px!important}
+    [data-shell="diag"]{padding:52px 18px!important}
+    [data-shell="footer"]{padding:30px 18px!important}
+    [data-shell="header"]{padding:12px 16px!important}
+    /* collapse fixed multi-column grids (stat band keeps its own hook) */
+    [data-grid]{grid-template-columns:1fr!important;gap:22px!important}
+    /* type scale */
+    h1{font-size:40px!important;letter-spacing:-.01em!important}
+    [data-shell="hero"]{padding:64px 20px 72px!important;gap:44px!important}
+    [data-heroimg]{max-height:420px!important}
+    #services a[data-svc], #pathways [data-grid] > div{padding:32px 24px!important;min-height:0!important}
+    h2{font-size:36px!important}
+    #testimonials > div > div{padding:36px 22px 28px!important}
+    #testimonials [style*="grid-template-columns:40px"]{grid-template-columns:1fr!important;gap:4px!important}
+    [data-evcard]{flex-basis:100%!important;grid-template-columns:1fr!important}
+    [data-evcard] > div:first-child{min-height:260px!important}
+    h2{font-size:34px!important}
+    h2{font-size:25px!important;letter-spacing:-.01em!important}
+    /* header */
+    header nav{flex-wrap:wrap!important;gap:10px 14px!important;justify-content:flex-end!important}
+    header nav a{font-size:13px!important}
+    /* diagnostic cards */
+    [data-card]{padding:28px 20px!important}
+    [data-card="report"]{padding:24px 20px 30px!important}
+    [data-banner]{flex-wrap:wrap!important;padding:20px!important}
+    footer > div{flex-direction:column!important;align-items:flex-start!important;text-align:left!important}
+    /* keep pillar labels from squeezing the bars */
+    [data-plabel]{width:104px!important;font-size:11.5px!important}
+  }
+  @media (max-width:520px){
+    h1{font-size:34px!important;line-height:1.05!important}
+    header nav a[href="insights.html"],header nav a[href="index.html#pathways"],header nav a[href="academy.html"]{display:none}
+    [data-evslide]{grid-template-columns:1fr!important;padding:24px!important}
+    [data-evmeta]{grid-template-columns:1fr 1fr!important;gap:14px 22px!important}
+    [data-badge]{white-space:normal!important;font-size:12px!important}
+    [data-statband]{gap:0!important}
+    [data-statband] > div{padding:16px 8px!important}
+    [data-card]{padding:24px 16px!important}
+    [data-plabel]{width:92px!important;font-size:11px!important}
+  }
+  html[data-rv] [data-reveal]{opacity:0;transform:translateY(40px) scale(.96);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1)}
+  html[data-rv] [data-reveal][data-in]{opacity:1;transform:none}
+  [data-reveal="2"]{transition-delay:.1s!important}
+  [data-reveal="3"]{transition-delay:.2s!important}
+  [data-reveal="4"]{transition-delay:.3s!important}
+  html[data-rv] [data-svc][data-reveal]{transform:translateY(70px) scale(.9);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.34,1.45,.5,1)}
+  html[data-rv] [data-svc][data-reveal][data-in]{transform:none}
+  [data-svc]::before{content:"";position:absolute;inset:0;background:#0F2A38;transform:translateY(101%);transition:transform .5s cubic-bezier(.2,.7,.2,1);z-index:-1}
+  [data-svc]:hover::before,[data-svc]:focus-visible::before{transform:none}
+  [data-svc] *{transition:color .35s ease}
+  [data-svc]:hover h3,[data-svc]:hover span{color:#fff!important}
+  [data-svc]:hover p{color:#C9D3DA!important}
+  [data-svc]:hover div{color:#F0A868!important}
+  @media (prefers-reduced-motion:reduce){html[data-rv] [data-reveal]{opacity:1;transform:none;transition:none}}
+  @media (max-width:1040px){ [data-herogrid]{grid-template-columns:1fr!important} [data-heroimg]{max-height:480px!important;max-width:440px} }
+  @media (max-width:1040px){
+    [data-hero3]{grid-template-columns:1fr!important;gap:0!important}
+    [data-hero3text]{padding:72px 0 28px!important}
+    [data-hero3photo] img{max-height:440px!important}
+    [data-stagger]{margin-top:0!important}
+    [data-statswrap]{margin-top:0!important;padding:0 16px!important;transform:translateY(-28px)}
+  }
+  @media (max-width:860px){
+    [data-stats]{border-radius:8px 56px 8px 56px!important;padding:26px 8px!important}
+    [data-stat]{padding:4px 8px!important}
+    [data-stat] div:first-of-type{font-size:30px!important}
+    [data-stat] div:last-child{font-size:11.5px!important}
+    [data-stat] svg{width:30px;height:30px}
+  }
+  @media (max-width:520px){ [data-hero3photo] img{max-height:360px!important} }
+
+.scp0:hover { background: rgb(154, 52, 18) !important; }
+.scp1:hover { background: rgb(255, 255, 255) !important; color: rgb(15, 42, 56) !important; }
+.scp2:hover { transform: translateY(-6px) !important; }
+.scp3:hover { background: rgb(154, 52, 18) !important; color: rgb(255, 255, 255) !important; }
+.scp4:hover { color: rgb(194, 65, 12) !important; border-color: rgb(194, 65, 12) !important; }
+.scp5:hover { background: rgb(19, 50, 74) !important; color: rgb(255, 255, 255) !important; }
+.scp6:hover { background: rgb(194, 65, 12) !important; }
+.scp7:hover { border-color: rgb(234, 88, 12) !important; }
+.scp8:hover { border-color: rgb(234, 88, 12) !important; background: rgb(251, 241, 231) !important; }
+.scp9:hover { border-color: rgb(216, 181, 142) !important; }
+.scpa:hover { background: rgb(15, 42, 56) !important; color: rgb(255, 255, 255) !important; }
+.scpb:hover { background: rgb(244, 241, 235) !important; }
+.scpc:hover { background: rgb(34, 52, 79) !important; }
+.scpd:hover { background: rgb(19, 50, 74) !important; }
+@media (max-width:860px){h1[data-pgh]{font-size:30px!important}}
+header nav a[aria-current="page"]{color:#C2410C!important}
+@media (max-width:520px){[data-stats]{grid-template-columns:1fr!important;padding:10px 22px!important}[data-stat]{border-left:0!important;border-top:1px solid rgba(255,255,255,.12);padding:18px 6px!important}[data-stat]:first-child{border-top:0}}
+</style>
+</head>
+<body>
+<div style="background: rgb(250, 248, 245); min-height: 100vh;"><header style="position: sticky; top: 0px; z-index: 50; background: rgba(250, 248, 245, 0.94); backdrop-filter: blur(10px); border-bottom: 1px solid rgb(230, 225, 216);">
+  <div data-shell="header" style="max-width: 1120px; margin: 0px auto; padding: 14px 28px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px;">
+    <a href="index.html" aria-label="Emesen Management, home" style="display: flex; flex-direction: column; align-items: flex-start; flex: 0 0 auto; text-decoration: none; line-height: 1;">
+      <span style="font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 30px; letter-spacing: -0.035em; color: rgb(15, 42, 56);">Emesen<span style="color: rgb(234, 88, 12); font-size: 1.15em;">.</span></span>
+      <span style="display: flex; align-items: center; gap: 7px; margin-top: 5px;"><span style="width: 26px; height: 2px; background: rgb(234, 88, 12); flex: 0 0 auto;"></span><span style="font-family: Inter; font-weight: 600; font-size: 8.5px; letter-spacing: 0.42em; color: rgb(75, 88, 98);">MANAGEMENT</span></span>
+    </a>
+    <nav style="display: flex; align-items: center; gap: 10px 28px; flex-wrap: wrap; justify-content: flex-end; flex: 1 1 auto; min-width: 0px;">
+      <a href="index.html#services" style="font-family: Inter; font-weight: 500; font-size: 14px; color: rgb(60, 70, 84); text-decoration: none; white-space: nowrap;">Services</a>
+      <a href="approach.html" style="font-family: Inter; font-weight: 500; font-size: 14px; color: rgb(60, 70, 84); text-decoration: none; white-space: nowrap;">Approach</a>
+      <a href="academy.html" style="font-family: Inter; font-weight: 500; font-size: 14px; color: rgb(60, 70, 84); text-decoration: none; white-space: nowrap;">Academy</a>
+      <a href="insights.html" style="font-family: Inter; font-weight: 500; font-size: 14px; color: rgb(60, 70, 84); text-decoration: none; white-space: nowrap;" aria-current="page">Insights</a>
+      <a href="contact.html" style="font-family: Inter; font-weight: 500; font-size: 14px; color: rgb(60, 70, 84); text-decoration: none; white-space: nowrap;">Contact</a>
+      <a href="diagnostic.html" style="font-family: Inter; font-weight: 600; font-size: 14px; color: rgb(255, 255, 255); background: rgb(15, 42, 56); padding: 10px 18px; border-radius: 3px 14px; text-decoration: none; white-space: nowrap;">Take the Diagnostic</a>
+    </nav>
+  </div></header><section id="insights">
+  <div data-shell="sect" style="max-width: 1120px; margin: 0px auto; padding: 112px 28px;">
+    <div style="display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+      <div>
+        <div style="font-family: Inter; font-weight: 600; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(194, 65, 12); margin-bottom: 18px;">Insights</div>
+        <h1 data-reveal="1" style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1.1; letter-spacing: -0.015em; color: rgb(15, 42, 56); margin: 0px;" data-pgh="">Thought pieces</h1>
+        <p style="font-family: Inter; font-size: 16.5px; line-height: 1.7; color: rgb(75, 88, 98); margin: 14px 0px 0px; text-wrap: pretty; max-width: 460px;">Field notes on delivery, diagnosis, and getting development projects back on track.</p>
+      </div>
+      <a href="https://www.linkedin.com/in/mwiche-namukulwa-pmp-b713b4a5/" target="_blank" rel="noopener" class="scp4" style="font-family: Inter; font-weight: 600; font-size: 15px; color: rgb(15, 42, 56); text-decoration: none; border-bottom: 1px solid rgb(15, 42, 56); padding-bottom: 3px;">Follow on LinkedIn</a>
+    </div>
+    <div style="margin-top: 44px; border-bottom: 1px solid rgb(230, 225, 216);">
+      <a data-reveal="1" href="https://www.linkedin.com/pulse/grow-zambia-agenda-needs-project-managers-mwiche-namukulwa-pmp-i6iwf" target="_blank" rel="noopener" class="scpb" style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 26px 0px; border-top: 1px solid rgb(230, 225, 216); text-decoration: none;">
+        <span style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.3; color: rgb(15, 42, 56); max-width: 760px;">From Policy to Delivery: The Project Managers Grow Zambia Needs</span>
+        <span style="font-family: Inter; font-weight: 600; font-size: 13.5px; color: rgb(194, 65, 12); white-space: nowrap;">Read on LinkedIn →</span>
+      </a>
+      <a data-reveal="1" href="https://www.linkedin.com/pulse/zambia-ready-deliver-our-projects-mwiche-namukulwa-pmp-ienpf" target="_blank" rel="noopener" class="scpb" style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 26px 0px; border-top: 1px solid rgb(230, 225, 216); text-decoration: none;">
+        <span style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.3; color: rgb(15, 42, 56); max-width: 760px;">Zambia Is Ready to Deliver. But Are Our Projects Ready to Deliver Zambia?</span>
+        <span style="font-family: Inter; font-weight: 600; font-size: 13.5px; color: rgb(194, 65, 12); white-space: nowrap;">Read on LinkedIn →</span>
+      </a>
+      <a data-reveal="1" href="https://www.linkedin.com/pulse/missing-third-skill-development-how-project-turns-namukulwa-pmp-fz5pf" target="_blank" rel="noopener" class="scpb" style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 26px 0px; border-top: 1px solid rgb(230, 225, 216); text-decoration: none;">
+        <span style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.3; color: rgb(15, 42, 56); max-width: 760px;">The Missing Third Skill in Development: How Project Management Turns Intention into Impact</span>
+        <span style="font-family: Inter; font-weight: 600; font-size: 13.5px; color: rgb(194, 65, 12); white-space: nowrap;">Read on LinkedIn →</span>
+      </a>
+      <a data-reveal="1" href="https://www.linkedin.com/pulse/new-funding-reality-which-ngos-survive-mwiche-namukulwa-pmp-xqpgf" target="_blank" rel="noopener" class="scpb" style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 26px 0px; border-top: 1px solid rgb(230, 225, 216); text-decoration: none;">
+        <span style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.3; color: rgb(15, 42, 56); max-width: 760px;">The New Funding Reality: Which NGOs Will Survive?</span>
+        <span style="font-family: Inter; font-weight: 600; font-size: 13.5px; color: rgb(194, 65, 12); white-space: nowrap;">Read on LinkedIn →</span>
+      </a>
+      <a data-reveal="1" href="https://www.linkedin.com/pulse/what-organising-national-conference-budget-taught-me-namukulwa-pmp-is3kf" target="_blank" rel="noopener" class="scpb" style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 26px 0px; border-top: 1px solid rgb(230, 225, 216); text-decoration: none;">
+        <span style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.3; color: rgb(15, 42, 56); max-width: 760px;">What Organising a National Conference on a Budget Taught Me</span>
+        <span style="font-family: Inter; font-weight: 600; font-size: 13.5px; color: rgb(194, 65, 12); white-space: nowrap;">Read on LinkedIn →</span>
+      </a>
+    </div>
+  </div></section><a href="contact.html" class="scpd" style="display: block; background: rgb(15, 42, 56); text-decoration: none; border-top: 1px solid rgba(255, 255, 255, 0.08);">
+  <div data-shell="sect" style="max-width: 1120px; margin: 0px auto; padding: 56px 28px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
+    <div>
+      <div style="font-family: Inter; font-weight: 600; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(240, 168, 104); margin-bottom: 10px;"><span class="sc-interp">Next page</span></div>
+      <div style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 40px; line-height: 1.1; letter-spacing: -0.015em; color: rgb(255, 255, 255);"><span class="sc-interp">Let's talk</span></div>
+    </div>
+    <span style="width: 60px; height: 60px; border-radius: 50%; background: rgb(234, 88, 12); color: rgb(255, 255, 255); font-size: 24px; display: flex; align-items: center; justify-content: center; flex: 0 0 auto;">→</span>
+  </div></a><footer style="background: rgb(16, 25, 42); color: rgb(154, 166, 180);">
+  <div data-shell="footer" style="max-width: 1120px; margin: 0px auto; padding: 40px 28px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;">
+    <a href="index.html" aria-label="Emesen Management, home" style="display: flex; flex-direction: column; align-items: flex-start; text-decoration: none; line-height: 1;">
+      <span style="font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 28px; letter-spacing: -0.035em; color: rgb(255, 255, 255);">Emesen<span style="color: rgb(234, 88, 12); font-size: 1.15em;">.</span></span>
+      <span style="display: flex; align-items: center; gap: 7px; margin-top: 5px;"><span style="width: 24px; height: 2px; background: rgb(234, 88, 12); flex: 0 0 auto;"></span><span style="font-family: Inter; font-weight: 600; font-size: 8px; letter-spacing: 0.42em; color: rgb(159, 176, 187);">MANAGEMENT</span></span>
+    </a>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 14px;">
+      <a href="approach.html" style="color: rgb(154, 166, 180); text-decoration: none;">Approach</a>
+      <a href="index.html#services" style="color: rgb(154, 166, 180); text-decoration: none;">Services</a>
+      <a href="diagnostic.html" style="color: rgb(154, 166, 180); text-decoration: none;">Diagnostic</a>
+      <a href="insights.html" style="color: rgb(154, 166, 180); text-decoration: none;">Insights</a>
+      <a href="academy.html" style="color: rgb(154, 166, 180); text-decoration: none;">Academy</a>
+      <a href="contact.html" style="color: rgb(154, 166, 180); text-decoration: none;">Contact</a>
+      <a href="mailto:emesenmanagement@gmail.com" style="color: rgb(154, 166, 180); text-decoration: none;">Email</a>
+      <a href="https://www.linkedin.com/company/emesen-management/" target="_blank" rel="noopener" style="color: rgb(154, 166, 180); text-decoration: none;">LinkedIn</a>
+    </div>
+    <div style="font-size: 13px; color: rgb(107, 118, 137);">© 2026 Emesen Management · Diagnosis-first project delivery</div>
+  </div></footer></div>
+<script src="site.js" defer></script>
+</body>
+</html>
